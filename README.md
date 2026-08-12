@@ -8,7 +8,7 @@ I build business-critical products: AI agents, SaaS dashboards, internal operati
 
 <a href="mailto:maruf@b-it.co"><img alt="Email" src="https://img.shields.io/badge/Email-maruf%40b--it.co-0B5FFF?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://github.com/Mezanur007"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Mezanur007-111827?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://github.com/Mezanur007/my-portfolio"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Systems%20%26%20Products-10AB7C?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Systems%20%26%20Products-10AB7C?style=for-the-badge&logo=vercel&logoColor=white"></a>
 
 </div>
 
@@ -43,6 +43,8 @@ I build business-critical products: AI agents, SaaS dashboards, internal operati
 
 ## Core Stack
 
+My current focus is Next.js, React, React Native, TypeScript, Supabase, and dependable business applications.
+
 <p align="center">
   <img alt="Core stack icons" src="https://skillicons.dev/icons?i=laravel,vue,flutter,ts,nodejs,firebase,postgres,github,vercel&theme=dark">
 </p>
@@ -56,6 +58,10 @@ I build business-critical products: AI agents, SaaS dashboards, internal operati
 </p>
 
 ## Public Proof
+
+### Featured developer portfolio
+
+[View the live portfolio](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/) · [Browse its source](https://github.com/Mezanur007/developer-portfolio)
 
 | Project | Signal | Contribution |
 | --- | --- | --- |
