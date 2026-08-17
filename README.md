@@ -57,6 +57,17 @@ My current focus is Next.js, React, React Native, TypeScript, Supabase, and depe
   <img alt="AI" src="https://img.shields.io/badge/AI-Agents%20%7C%20Automation-6F42C1?style=flat-square">
 </p>
 
+## Dynamic GitHub Signal
+
+<div align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Mezanur007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true">
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mezanur007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8">
+</div>
+
+<div align="center">
+  <img width="96%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Mezanur007&theme=tokyo-night&hide_border=true&area=true&custom_title=Engineering%20Activity">
+</div>
+
 ## Public Proof
 
 ### Featured developer portfolio
