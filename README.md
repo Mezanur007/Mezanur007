@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mezanur Maruf, Co-Founder and CTO of BI Technology: building SaaS platforms, AI automation and operations systems" width="100%">
+<img src="assets/banner-cto.svg" alt="Mezanur Maruf, Co-Founder and CTO of BI Technology: building SaaS platforms, AI automation and operations systems" width="100%">
 
 <br>
 
