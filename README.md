@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mezanur Maruf: software engineer building SaaS platforms, AI automation and operations systems" width="100%">
+<img src="assets/banner.svg" alt="Mezanur Maruf, Co-Founder and CTO of BI Technology: building SaaS platforms, AI automation and operations systems" width="100%">
 
 <br>
 
@@ -12,7 +12,7 @@
 
 ## 👋 About
 
-I build business-critical software at **B-IT (BI Technology)**: multi-tenant SaaS products, AI agents and internal tools that run day-to-day operations. I care about clear product thinking, simple architecture and systems that keep working after launch.
+I am the **Co-Founder and CTO of [BI Technology (B-IT)](https://b-it.co)**. I lead the engineering and build business-critical software: multi-tenant SaaS products, AI agents and internal tools that run day-to-day operations. I care about clear product thinking, simple architecture and systems that keep working after launch.
 
 ## 🧭 What I build
 
