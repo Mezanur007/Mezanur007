@@ -1,66 +1,89 @@
 <div align="center">
 
-# Mezanur Maruf
+<img src="assets/banner-cto.svg" alt="Mezanur Maruf, Co-Founder and CTO of BI Technology: building SaaS platforms, AI automation and operations systems" width="100%">
 
-**Co-Founder & CTO at [BI Technology (B-IT)](https://b-it.co)**
-Building multi-tenant SaaS, AI agents and operations software that teams use every day.
+<br>
 
-<br/>
-
-[![Email](https://img.shields.io/badge/Email-maruf%40b--it.co-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maruf@b-it.co)
-[![Company](https://img.shields.io/badge/Company-b--it.co-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://b-it.co)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/Mezanur007)
+[![Email](https://img.shields.io/badge/maruf%40b--it.co-0B5FFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maruf@b-it.co)
+[![Company](https://img.shields.io/badge/b--it.co-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://b-it.co)
+[![Portfolio](https://img.shields.io/badge/Portfolio-10AB7C?style=for-the-badge&logo=vercel&logoColor=white)](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/)
 
 </div>
 
----
+## 👋 About
 
-## About
+I am the **Co-Founder and CTO of [BI Technology (B-IT)](https://b-it.co)**. I lead the engineering and build business-critical software: multi-tenant SaaS products, AI agents and internal tools that run day-to-day operations. I care about clear product thinking, simple architecture and systems that keep working after launch.
 
-I lead engineering at BI Technology, a software company serving businesses across Saudi Arabia and beyond. Since 2024 we have delivered 110+ projects for 80+ clients.
+## 🧭 What I build
 
-My focus is simple: clear product thinking, simple architecture, and systems that keep working after launch.
+<table>
+<tr>
+<td width="25%" valign="top">
 
-## What I build
+**🤖 AI automation**<br>
+<sub>Voice calling agents, guided workflows and AI-assisted review.</sub>
+
+</td>
+<td width="25%" valign="top">
+
+**☁️ SaaS platforms**<br>
+<sub>Multi-tenant APIs, tenant dashboards, admin panels and customer apps.</sub>
+
+</td>
+<td width="25%" valign="top">
+
+**📊 Operations tools**<br>
+<sub>ERP and CRM, sales monitoring, daily reporting and workforce coordination.</sub>
+
+</td>
+<td width="25%" valign="top">
+
+**🌐 Web and mobile**<br>
+<sub>Bilingual (Arabic and English) sites, lead capture, booking and PDF export.</sub>
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech stack
 
 | | |
 |---|---|
-| **SaaS platforms** | Multi-tenant APIs, tenant dashboards, admin panels and customer apps |
-| **AI automation** | Voice calling agents, guided workflows, AI-assisted review |
-| **Operations software** | ERP and CRM, sales monitoring, daily reporting, workforce coordination |
-| **Web and mobile** | Bilingual (Arabic and English) sites, lead capture, booking, PDF export |
+| **Frontend** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue](https://img.shields.io/badge/Vue-42b883?style=flat-square&logo=vuedotjs&logoColor=white) |
+| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Backend** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Ship** | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=white) |
 
-## Tech stack
+## 🚀 Selected work
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+Most client and company products are private, so they are summarised here rather than linked.
 
-## How I work
+| Product | What it does |
+|---|---|
+| **BITEX ERP and CRM** | Bilingual ERP suite with accounting, CRM and Saudi ZATCA e-invoicing compliance. [Public CRM](https://github.com/Mezanur007/bitex-erp-crm) |
+| **Smart Coordinator** | Multi-tenant SaaS: API, super-admin, tenant dashboard and customer mobile app. |
+| **AI calling agents** | Realtime voice agents for structured call handling and hand-off. [Calling Agent](https://github.com/Mezanur007/calling-agent) |
+| **Sales and lead tools** | Field sales monitoring, bilingual CRM and lead follow-up accountability. |
+| **Company web platform** | Lead capture, guided chat, meeting scheduling, admin and PDF export. [Company profile](https://github.com/Mezanur007/about-b-it) |
+| **Developer portfolio** | Accessible full-stack portfolio. [Live](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/) · [Source](https://github.com/Mezanur007/developer-portfolio) |
 
-- **Product first.** Start from the workflow the user actually has, then pick the technology.
-- **Simple architecture.** Fewer moving parts, easier to maintain and hand over.
-- **Built to last.** Monitoring, backups and clear documentation from day one.
+## 🌍 Open source
 
-## GitHub stats
+- **[Senior Engineering Board for Codex](https://github.com/Mezanur007/codex-senior-engineering-board)**: a public Codex skill for adversarial audits of code, PRs, architecture and launch readiness.
+- **[tldr-pages/tldr](https://github.com/tldr-pages/tldr/pull/22732)**: merged pull request adding the `try-rs` command page.
+
+## 🧠 How I work
+
+`Product clarity` → `simple architecture` → `fast iteration` → `operational reliability`
+
+I use AI as an engineering accelerator, and I still insist on review, maintainability and production-safe decisions.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Mezanur007&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mezanur007&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+<br>
+
+**Open to conversations about SaaS, AI automation and operations software.**<br>
+[maruf@b-it.co](mailto:maruf@b-it.co)
 
 </div>
-
-## Work with me
-
-Looking to build a SaaS product, automate operations or add AI to your workflow?
-Reach me at **[maruf@b-it.co](mailto:maruf@b-it.co)** or visit **[b-it.co](https://b-it.co)**.
