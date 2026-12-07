@@ -7,6 +7,7 @@
 [![Email](https://img.shields.io/badge/maruf%40b--it.co-0B5FFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maruf@b-it.co)
 [![Company](https://img.shields.io/badge/b--it.co-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://b-it.co)
 [![Portfolio](https://img.shields.io/badge/Portfolio-10AB7C?style=for-the-badge&logo=vercel&logoColor=white)](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mezanur-rahman-maruf/)
 
 <br>
 
@@ -121,6 +122,6 @@ I also build AI into the products themselves: realtime voice agents, guided work
 ### Let's build something that works
 
 **Open to conversations about SaaS, AI automation and operations software.**<br>
-[maruf@b-it.co](mailto:maruf@b-it.co) · [b-it.co](https://b-it.co) · [Portfolio](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/)
+[maruf@b-it.co](mailto:maruf@b-it.co) · [LinkedIn](https://www.linkedin.com/in/mezanur-rahman-maruf/) · [b-it.co](https://b-it.co) · [Portfolio](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/)
 
 </div>
