@@ -8,11 +8,20 @@
 [![Company](https://img.shields.io/badge/b--it.co-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://b-it.co)
 [![Portfolio](https://img.shields.io/badge/Portfolio-10AB7C?style=for-the-badge&logo=vercel&logoColor=white)](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/)
 
+<br>
+
+![Projects delivered](https://img.shields.io/badge/Projects%20delivered-110%2B-0B5FFF?style=flat-square&labelColor=111827)
+![Clients](https://img.shields.io/badge/Clients-80%2B-10AB7C?style=flat-square&labelColor=111827)
+![Building since](https://img.shields.io/badge/B--IT%20since-2024-6D5EF5?style=flat-square&labelColor=111827)
+![Languages](https://img.shields.io/badge/Arabic%20%26%20English-bilingual%20products-F59E0B?style=flat-square&labelColor=111827)
+
 </div>
 
 ## 👋 About
 
 I am the **Co-Founder and CTO of [BI Technology (B-IT)](https://b-it.co)**. I lead the engineering and build business-critical software: multi-tenant SaaS products, AI agents and internal tools that run day-to-day operations. I care about clear product thinking, simple architecture and systems that keep working after launch.
+
+At B-IT we serve businesses across Saudi Arabia and beyond, turning day-to-day workflows into software people actually use.
 
 ## 🧭 What I build
 
@@ -83,7 +92,9 @@ I use AI as an engineering accelerator, and I still insist on review, maintainab
 
 <br>
 
+### Let's build something that works
+
 **Open to conversations about SaaS, AI automation and operations software.**<br>
-[maruf@b-it.co](mailto:maruf@b-it.co)
+[maruf@b-it.co](mailto:maruf@b-it.co) · [b-it.co](https://b-it.co) · [Portfolio](https://maruf-developer-portfolio.maruf-bit-co.chatgpt.site/)
 
 </div>
